@@ -1,0 +1,137 @@
+<!-- Portfólio pessoal desenvolvido por Dominique Bittencourt para 
+ a disciplina de Aplicação Web e Móveis do curso de Engenharia de Software -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<!-- Metadados básicos e link do meu arquivo CSS -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+<!-- Menu: meu nome à esquerda e navegação por âncoras à direita -->
+<header class="menu">
+    <h4 class="menu-h4">Dominique Bittencourt</h4>
+    <!-- Links do menu: leva até a seção correspondente -->
+    <a href="#Sobre" class="menu-direito">Sobre</a>
+    <a href="#Formacao" class="menu-direito">Formação</a>
+    <a href="#Projetos" class="menu-direito">Projetos</a>
+    <a href="#Contato" class="menu-direito">Contato</a>
+</header>
+
+
+<main>
+<!-- Bloco de abertura com título, descrição e botões -->
+    <section class="apresentacao">
+        <div class="apresentacao-texto">
+            <h3 class="apresentacao-h3">Futura Engenheira de Software</h3>
+            <h1 class="apresentacao-h1">Olá! Eu sou Dominique Bittencourt</h1>
+            <p class="apresentacao-p">E este é o meu portfólio — um reflexo da minha 
+                    jornada como futura Engenheira de Software.</p>
+<!-- botão principal: leva direto para a seção de projetos -->
+            <a href="#Projetos" class="botao botao-projetos">Projetos</a>
+<!-- botão secundário: abre meu perfil no LinkedIn em nova aba -->
+            <a href="https://www.linkedin.com/in/dominique-bittencourt-18b925338/" 
+            class="botao botao-linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+<!-- Imagem de destaque do bloco de abertura -->
+        <div class="apresentacao-foto">
+            <img src="header.svg" alt="Foto da Dominique Bittencourt">
+        </div>
+    </section>
+
+<!-- SOBRE: card em grid (texto à esquerda, imagem à direita) -->
+    <section id="Sobre" class="sobre">
+        <h2 class="sobre-h2">Sobre</h2>
+        <p class="sobre-p">
+                Explorando a área da tecnologia, curiosa por Inteligência Artificial, 
+                Machine Learning e Metodologias Ágeis, 
+                estou sempre explorando novos caminhos para aprender e aplicar conhecimento 
+                de forma prática. Atualmente, atuo como educadora da Educação Infantil na rede municipal de Nova Serrana, experiência que 
+                fortalece minhas habilidades de comunicação, colaboração e trabalho em equipe.
+        </p>
+<!-- Foto da seção -->
+        <img src="sobre.svg" class="sobre-img" 
+        alt="Foto de Dominique Bittencourt">
+    </section>
+
+
+<!-- FORMAÇÃO: card em grid (texto à esquerda, imagem à direita) -->
+    <section id="Formacao" class="formacao">
+        <h2 class="formacao-h2">Formação</h2>
+        <p class="formacao-p">
+            Foi no fim do 4º período de Letras na UEMG que percebi 
+            que meu caminho era a tecnologia. A partir daí, iniciei 
+            a graduação em Engenharia de Software no Centro Universitário 
+            Internacional (UNINTER), onde estou no 2º período. Para fortalecer 
+            a prática, complemento os estudos com trilhas da Alura, focadas em 
+            gestão e metodologias ágeis.
+        </p>
+<!-- Foto da seção -->
+  <img src="formation.jpeg" class="formacao-img" alt="Chapéu de formatura e livros">
+    </section>
+
+
+
+<!-- PROJETOS: card em grid invertido (imagem à esquerda, texto à direita) -->
+    <section id="Projetos" class="projetos">
+        <h2 class="projetos-h2">Projetos</h2>
+        <p class="projetos-p">
+                Embora ainda não tenha projetos finalizados, estou em constante aprendizado 
+                e aberta a novas oportunidades para crescer e aplicar meus conhecimentos. 
+                Esse portfólio marca meu primeiro projeto, desenvolvido com VScode, Figma 
+                e conhecimentos em HTML e CSS.
+        </p>
+<!-- Imagem da seção; alt descritivo para acessibilidade -->
+        <img src="projetos.svg" class="projetos-img"
+        alt="Notebook aberto com código em uma tela e caderno com anotações escritas à mão, em um ambiente de café.">
+    </section>
+
+
+<!-- CONTATO: card em grid invertido (imagem à esquerda, texto à direita) -->
+    <section id="Contato" class="contato">
+        <h2 class="contato-h2">Contato</h2>
+        <p class="contato-p">
+                Sinta-se à vontade para entrar em contato para trocar ideias, tirar dúvidas 
+                ou falar sobre oportunidades.
+        </p>
+<!-- Imagem da seção; alt descritivo para acessibilidade -->
+        <img src="contato.svg" class="contato-img"
+        alt="Imagem de um aparelho celular">
+    </section>
+</main>
+
+
+<!-- Rodapé: formulário, redes sociais e créditos -->
+<footer class="footer">
+    <h2 class="footer-h2">Convite para Projetos</h2>
+    <form class="formulario-contato" method="get">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Mensagem" required></textarea>
+        <button type="button">Enviar</button>
+    </form>
+    <br>
+<!-- Ícones clicáveis das minhas redes -->
+    <div class="redes-sociais">
+        <a href="https://www.instagram.com/dodusca?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+        target="_blank" rel="noopener noreferrer"><img src="instagram.svg" alt="Instagram"></a>
+        <a href="https://www.linkedin.com/in/dominique-bittencourt-18b925338/"
+        target="_blank" rel="noopener noreferrer"><img src="linkedin.svg" alt="LinkedIn"></a>
+        <a href="mailto:dominique280804@gmail.com"
+        target="_blank" rel="noopener noreferrer"><img src="email.svg" alt="Email"></a>
+    </div>
+    <br>
+<!-- Créditos -->
+    <p class="footer-p"><strong>Dominique Bittencourt</strong></p>
+    <br>
+    <p class="footer-p-ano"><strong>2025</strong></p>
+<!-- Onda decorativa do rodapé; meramente estética. -->
+    <img src="rodape.svg" alt="" aria-hidden="true">
+</footer>
+</body>
+</html>

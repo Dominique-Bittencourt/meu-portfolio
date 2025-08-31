@@ -1,0 +1,455 @@
+/* Fonte para os parágrafos (Inter) – carrego direto do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Box-sizing previsível em todos os elementos. */
+*, *::before, *::after { box-sizing: border-box; }
+
+
+/* Rolagem suave para navegação por âncoras */
+html { 
+    scroll-behavior: smooth; 
+}
+
+/* Para compensar a altura do menu */
+section {
+    scroll-margin-top: 72px;
+}
+
+/* Cores base do tema e ajustes da página */
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #e5e5e6;
+    color: #25282B;
+}
+
+/* Evita rolagem lateral acidental em desktops menores */
+html, body { overflow-x: hidden; }
+
+/* Aplico a fonte apenas nos parágrafos */
+p {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+               "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+/* Barra do topo (sticky): alinhamento em flex e respiro lateral. */
+.menu {
+    position: sticky;   
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 64px;
+    background: transparent;
+}
+
+/* Meu nome à esquerda */
+.menu-h4 {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    color: #25282B;
+    margin: 0;
+}
+
+/* Empurro o primeiro link do menu para a direita (os demais acompanham) */
+.menu .menu-direito:first-of-type {
+    margin-left: auto;
+}
+
+/* Links do menu: branco sobre o hero + sombra de texto para legibilidade. */
+.menu-direito, .menu-direito:visited {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 20px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    transition: color .2s ease, background-color .2s ease;
+    text-shadow: 0 1px 1px rgba(0,0,0,.25);
+}
+
+/* Hover do menu: amarelo do projeto. */
+.menu-direito:hover {
+    color: #FDC435;
+}
+
+/* Foco visível no teclado (acessibilidade). */
+.menu-direito:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(253,196,53, .35);
+    background: rgba(255,255,255, .04);
+}
+
+/* HERO: grid em duas colunas (texto | imagem) e padding alinhado ao menu. */
+.apresentacao {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 520px;
+    align-items: start;
+    gap: 48px;
+    padding: 64px 64px 0;
+}
+
+/* Coluna de texto: largura máxima confortável e respiro no topo. */
+.apresentacao-texto {
+    max-width: 42rem;
+    padding-top: 48px;
+}
+
+/* Estilo base dos botões (forma, peso e animações). */
+.botao {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 18px;
+    margin-right: 12px;
+    transition: transform .08s ease, 
+    box-shadow .2s ease, background-color .2s ease, 
+    color .2s ease, border-color .2s ease;
+}
+
+/* Botão primário (Projetos) */
+.botao-projetos {
+    background: #f2b537;
+    color: #111;
+    box-shadow: 0 6px 20px rgba(242,181,55,.35);
+}
+
+.botao-projetos:hover {
+    transform: translateY(-1px);
+}
+
+.botao-projetos:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(242,181,55,.25);
+}
+
+/* Botão secundário (LinkedIn) */
+.botao-linkedin {
+    background: transparent;
+    color: #111;
+    border: 2px solid #d9d9d9;
+}
+.botao-linkedin:hover {
+    border-color: #bfbfbf;
+    transform: translateY(-1px);
+}
+.botao-linkedin:active {
+    transform: translateY(0);
+}
+
+/* Subtítulo do hero */
+.apresentacao-h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #F2B537;
+    margin-bottom: 16px;
+}
+
+/* Título grande do hero */
+.apresentacao-h1 {
+    font-size: clamp(2rem, 2.6vw + 1rem, 3.5rem);
+    line-height: 1.1;
+    font-weight: 800;
+    margin: 0 0 16px;
+}
+
+/* Parágrafo do hero */
+.apresentacao-p {
+    max-width: 36ch;
+    line-height: 1.6;
+    margin: 0 0 24px;
+    color: #3b3b3b;
+}
+
+/* Quadro da imagem do hero */
+.apresentacao-foto {
+    position: relative;
+    height: 520px;
+    overflow: visible;
+}
+
+/* Imagem do hero posicionada absoluta para o efeito de recorte/overlap. */
+.apresentacao-foto img {
+    position: absolute;
+    top: -120px;
+    right: -80px;
+    width: 780px;
+    height: auto;
+    display: block;
+}
+
+/* Base dos cards: largura, sombra, bordas e grid (texto | imagem). */
+
+.sobre,
+.formacao,
+.projetos,
+.contato {
+    max-width: 1120px;
+    margin: 64px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(16,24,40,.08);
+    display: grid;
+    grid-template-columns: 1.15fr 520px;
+    gap: 32px;
+    align-items: center;
+    overflow: visible; 
+}
+
+.sobre { 
+    position: relative;
+    gap: 56px;   
+}
+
+.formacao { 
+  position: relative;
+  gap: 56px;
+}
+
+.sobre::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -28px;
+    transform: translateX(-50%);
+    width: 64px;
+    height: 6px;
+    background: #F2B537;
+    border-radius: 3px;
+}
+
+.sobre-img,
+.formacao-img {
+    border-radius: 0 18px 18px 0;
+}
+
+.projetos-img {
+    border-radius: 18px 0 0 18px;
+}
+
+.sobre-h2,
+.formacao-h2,
+.projetos-h2,
+.contato-h2 {
+    font-size: clamp(1.8rem, 1.3vw + 1.2rem, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.sobre-p,
+.formacao-p,
+.projetos-p,
+.contato-p {
+    line-height: 1.7;
+    color: #3b3b3b;
+    max-width: 60ch;
+}
+
+.sobre-h2,
+.sobre-p { 
+    grid-column: 1; 
+}
+
+.sobre-img { 
+    grid-column: 2; 
+    grid-row: 1 / span 2;
+    width: 100%;
+    height: 360px;   
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.formacao-h2,
+.formacao-p { 
+  grid-column: 1; 
+}
+
+.formacao-img { 
+  grid-column: 2; 
+  grid-row: 1 / span 2;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.projetos { 
+    grid-template-columns: 520px 1.15fr;
+}
+
+.projetos-img { 
+    grid-column: 1; 
+    grid-row: 1 / span 2;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.projetos-h2,
+.projetos-p { 
+    grid-column: 2; 
+}
+
+.contato { grid-template-columns: 520px 1.15fr; }   /* img | texto */
+
+.contato-h2,
+.contato-p { 
+    grid-column: 2; 
+}
+
+.contato-img { 
+    grid-column: 1; 
+    grid-row: 1 / span 2;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    border-radius: 18px 0 0 18px;
+}
+
+/* Rodapé centralizado */
+.footer {
+    text-align: center;
+    padding: 72px 0 0;
+    background: transparent;
+}
+
+/* Título do rodapé com destaque */
+.footer-h2 {
+    font-size: clamp(1.8rem, 1.2vw + 1.2rem, 2.2rem);
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+
+/* Barrinha amarela sob o título do rodapé */
+.footer-h2::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 6px;
+    background: #F2B537;
+    border-radius: 3px;
+    margin: 10px auto 0;
+}
+
+/* Formulário */
+
+.formulario-contato {
+    width: min(520px, 92%);
+    margin: 16px auto 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+    width: 100%;
+    background: #fff;
+    border: 1.5px solid #E5E7EB;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 16px;
+    color: #111;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.formulario-contato input::placeholder,
+.formulario-contato textarea::placeholder {
+    color: #9aa0a6;
+}
+
+.formulario-contato input:focus,
+.formulario-contato textarea:focus {
+    border-color: #F2B537;
+    box-shadow: 0 0 0 3px rgba(242,181,55,.25);
+}
+
+.formulario-contato textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.formulario-contato button {
+    align-self: flex-end;
+    background: #F2B537;
+    color: #111;
+    font-weight: 600;
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 18px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(242,181,55,.35);
+    transition: transform .08s ease, box-shadow .2s ease, opacity .2s ease;
+}
+
+.formulario-contato button:hover { 
+    transform: translateY(-1px); 
+}
+
+.formulario-contato button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 16px rgba(242,181,55,.25);
+}
+
+/* Ícones de redes sociais centralizados com espaço entre si */
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 12px 0 8px;
+}
+
+.redes-sociais a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border-radius: 10px;
+    transition: transform .12s ease, background-color .2s ease;
+}
+
+.redes-sociais a:hover {
+    transform: translateY(-2px);
+    background: rgba(0,0,0,.04);
+}
+
+.redes-sociais img { 
+    width: 26px; 
+    height: 26px; 
+    display: block; 
+}
+
+/* Créditos no rodapé. */
+.footer-p {
+    margin: 4px 0;
+    color: #9AA0A6;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footer-p-ano {
+    font-weight: 600;
+}
+
+
+
+
+
